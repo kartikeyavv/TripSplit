@@ -1,0 +1,10 @@
+node_modules/
+.firebase/
+.firebaserc
+.env*
+*.log
+*serviceAccount*.json
+*.pem
+public/app.js
+public/app.css
+.DS_Store

@@ -1,0 +1,18 @@
+{
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/page.tsx --external:/coast.svg --bundle --minify --outfile=public/app.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  },
+  "name": "tripsplit",
+  "version": "1.0.0",
+  "author": "kartikeyavv",
+  "type": "module"
+}

@@ -11,7 +11,7 @@
   "devDependencies": {
     "esbuild": "^0.25.0"
   },
-  "name": "tripsplit",
+  "name": "tallyroam",
   "version": "1.0.0",
   "author": "kartikeyavv",
   "type": "module"

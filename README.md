@@ -1,10 +1,12 @@
-# TripSplit
+# TallyRoam
 
-**Made by kartikeyavv** · [Open TripSplit](https://tripsplit-f4128.web.app/)
+Shared journeys. Fair expenses.
+
+**Made by kartikeyavv** · [Open TallyRoam](https://tripsplit-f4128.web.app/)
 
 ![Illustrated Goa sunset with a sailboat and palms](public/coast.svg)
 
-TripSplit helps friends answer two questions at the end of a trip. How much did each person spend, and who still owes whom?
+TallyRoam helps friends answer two questions at the end of a trip. How much did each person spend, and who still owes whom?
 
 Open the sample Goa trip to try it without signing in. For a shared trip, sign in with Google or email, create a group, and send friends the invitation link.
 
@@ -25,7 +27,7 @@ Ravi pays Asha ₹150 outside the app and records the repayment. Both balances r
 - A local text classifier suggests a category from the description. You can override it.
 - The calculator works in integer paise. Leftover paise go to participants in selection order, one each.
 - Smart settle pairs the largest debtor with the largest creditor until balances reach zero.
-- Add TripSplit to a phone’s home screen using the browser menu. Shared trips require an internet connection.
+- Add TallyRoam to a phone’s home screen using the browser menu. Shared trips require an internet connection.
 
 ## Run the sample locally
 

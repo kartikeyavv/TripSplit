@@ -203,14 +203,14 @@ export default function Home() {
         <nav>
           <strong>
             <img src="/favicon.svg" />
-            TripSplit
+            TallyRoam
           </strong>
           <button onClick={() => open("My trips")}>
             <I i={9} /> My trips <I i={7} />
           </button>
           <button
             aria-label="Install app"
-            onClick={() => open("Install TripSplit")}
+            onClick={() => open("Install TallyRoam")}
           >
             <I i={11} />
             <span>Install app</span>
@@ -421,7 +421,7 @@ export default function Home() {
             </section>
           </aside>
         </div>
-        <footer>© TripSplit · made by kartikeyavv</footer>
+        <footer>Shared journeys. Fair expenses.<br />© 2026 TallyRoam · Made by kartikeyavv</footer>
       </main>
       {modal && (
         <div
@@ -668,7 +668,7 @@ export default function Home() {
                   {who(item.from.id)} → {who(item.to.id)} · {money(item.a)}
                 </h3>
                 <p>
-                  Only the sender can record a completed transfer. TripSplit
+                  Only the sender can record a completed transfer. TallyRoam
                   does not move money.
                 </p>
                 {item.from.id === me && (
@@ -692,7 +692,7 @@ export default function Home() {
                 )}
               </>
             )}
-            {modal === "Install TripSplit" && (
+            {modal === "Install TallyRoam" && (
               <>
                 <p>
                   iPhone · Open in Safari, tap Share, then Add to Home Screen.

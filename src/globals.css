@@ -434,3 +434,8 @@ p {
     font-size: 18px;
   }
 }
+footer { line-height: 1.7; }
+@media (max-width: 380px) {
+  nav strong { font-size: 16px; letter-spacing: -0.7px; }
+  nav button { font-size: 12px; gap: 3px; }
+}
